@@ -1,0 +1,134 @@
+body {
+	min-height: 100%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 108px;
+	color: #fff;
+	font-family: 'Bounded';
+	line-height: normal;
+	letter-spacing: -0.3px;
+	text-align: center;
+	background-color: #101010;
+	padding: 64px 12px 59px 12px;
+	border-radius: 10px;
+	overflow: auto;
+}
+
+
+
+/* column */
+
+.column {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 9px;
+	text-align: left;
+}
+
+.column-text1 {
+	font-size: 9px;
+	font-weight: 400;
+}
+
+.column-text2 {
+	font-size: 14px;
+	font-weight: 500;
+}
+/* end column*/
+
+
+.card-circle {
+	position: absolute; top: 0; 
+	width: 24px; height: 24px;
+	border-radius: 50%;
+}
+
+.cards {
+	position: relative;
+	width: 100%;
+	max-width: 354px;
+	min-height: 336px;
+	flex-shrink: 0;
+	font-family: 'SF Pro Text';
+}
+
+
+
+/* card */
+
+.card {
+	position: absolute;
+	transform-origin: 50% 50%;
+	backdrop-filter: blur(6px);
+	width: 270px;
+	min-height: 160px;
+	background: linear-gradient(251deg, rgba(65, 67, 71, 0.7) 0%, rgba(65, 67, 71, 0) 99%) top left / auto auto no-repeat;
+	border: 0.5px solid #c3c5c9;
+	border-radius: 20px;
+}
+
+.card-row {
+	position: absolute; top: 101px; left: 20px; 
+	display: flex;
+	align-items: flex-start;
+	gap: 16px;
+}
+
+.card-group {
+	position: absolute; top: 22px; right: 21px; 
+	width: 38px; height: 24px;
+}
+/* end card*/
+
+
+.card1 {
+	top: 32px; left: 16px; 
+	rotate: 15deg;
+}
+
+.card1 .card-circle-gray {
+	left: 14px; 
+	background-color: #515558;
+}
+
+.card1 .card-circle-blue {
+	left: 0; 
+	background-color: rgba(64, 162, 242, 0.7);
+}
+
+.card2 {
+	top: 144px; right: 16px; 
+	rotate: -15deg;
+}
+
+.card2 .card-circle-gray {
+	left: 14px; 
+	background-color: #515558;
+}
+
+.card2 .card-circle-blue {
+	left: 0; 
+	background-color: rgba(64, 162, 242, 0.7);
+}
+
+.subtitle-azure {
+	align-self: stretch;
+	font-size: 24px;
+}
+
+.btn {
+	margin-left: -1px; margin-top: 137px;
+	width: 100%;
+	max-width: 335px;
+	display: flex;
+	justify-content: center;
+	font-size: 16px;
+	font-style: normal;
+	letter-spacing: -0.3px;
+	text-align: center;
+	background-color: #40a2f2;
+	padding: 17px 16px;
+	border-radius: 50px;
+}

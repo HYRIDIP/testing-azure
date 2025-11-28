@@ -1,0 +1,25 @@
+/* fonts definitions */
+
+@font-face {
+	font-family: 'SF Pro Text';
+	font-style: normal;
+	font-weight: 400;
+	src: url(../fonts/sf-pro-text-regular.otf);
+}
+
+
+@font-face {
+	font-family: 'SF Pro Text';
+	font-style: normal;
+	font-weight: 500;
+	src: url(../fonts/sf-pro-text-medium.ttf);
+}
+
+
+@font-face {
+	font-family: 'Bounded';
+	font-style: normal;
+	font-weight: 400;
+	src: url(../fonts/bounded-regular.otf);
+}
+
